@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polityka prywatności — Personal OS</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #1d1d1f; }
+  h2 { margin-top: 2rem; }
+  a { color: #0b57d0; }
+</style>
+</head>
+<body>
+<h1>Polityka prywatności — Personal OS</h1>
+<p>Obowiązuje od: 18 grudnia 2026 r.</p>
+
+<h2>1. Czym jest aplikacja</h2>
+<p>Personal OS to prywatna, niekomercyjna aplikacja do organizacji życia (Windows, Android). Dane użytkownika zapisywane są najpierw lokalnie na jego urządzeniu, a po zalogowaniu synchronizowane między jego urządzeniami przez serwer Supabase.</p>
+
+<h2>2. Jakie dane przetwarzamy</h2>
+<ul>
+  <li><strong>Konto:</strong> adres e-mail, nazwa wyświetlana; przy logowaniu przez Google — adres e-mail i podstawowe dane profilu (imię, zdjęcie) udostępnione przez Google.</li>
+  <li><strong>Treści użytkownika:</strong> zadania, wydarzenia, notatki, projekty, czaty AI — tworzone przez użytkownika i widoczne tylko dla niego oraz członków jego przestrzeni roboczej.</li>
+  <li><strong>Google Calendar (opcjonalnie):</strong> wydarzenia z głównego kalendarza Google użytkownika (tytuł, opis, miejsce, czas, powtarzanie, status), wyłącznie po jego wyraźnej zgodzie.</li>
+</ul>
+
+<h2>3. Jak używamy danych Google</h2>
+<ul>
+  <li>Dane z Google Calendar służą wyłącznie do wyświetlania wydarzeń w aplikacji i synchronizacji zmian w obie strony między aplikacją a głównym kalendarzem Google użytkownika.</li>
+  <li>Tokeny dostępu Google przechowywane są wyłącznie po stronie serwera w zaszyfrowanym magazynie (Supabase Vault) i nigdy nie trafiają do urządzeń.</li>
+  <li>Nie sprzedajemy, nie udostępniamy i nie przekazujemy danych Google osobom trzecim, nie używamy ich do reklam ani do trenowania modeli AI.</li>
+  <li>Wykorzystanie i przekazywanie informacji otrzymanych z interfejsów API Google jest zgodne z <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, w tym z wymogami „Limited Use”.</li>
+</ul>
+
+<h2>4. Modele AI</h2>
+<p>Czaty AI działają z kluczem API wpisanym przez użytkownika (u wybranego przez niego dostawcy). Treść rozmowy jest wysyłana bezpośrednio z urządzenia do tego dostawcy. Dane z Google Calendar nie są wysyłane do modeli AI.</p>
+
+<h2>5. Przechowywanie i bezpieczeństwo</h2>
+<p>Dane na serwerze są chronione regułami dostępu (Row Level Security) — każdy użytkownik widzi tylko swoje przestrzenie robocze. Połączenia są szyfrowane (HTTPS). Logi nie zawierają treści użytkownika.</p>
+
+<h2>6. Twoje prawa i usuwanie danych</h2>
+<ul>
+  <li>Integrację z Google możesz w każdej chwili odłączyć w ustawieniach aplikacji — tokeny są wtedy unieważniane i usuwane, a wydarzenia Google znikają z aplikacji (w Google pozostają bez zmian).</li>
+  <li>Dostęp możesz też cofnąć na stronie <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  <li>Możesz zażądać usunięcia konta i wszystkich danych.</li>
+</ul>
+
+<h2>7. Kontakt</h2>
+<p>Pytania i żądania dotyczące danych: <a href="https://github.com/KUBA-GG/personal-os-site/issues">zgłoszenie w repozytorium projektu</a> albo adres e-mail pomocy podany na ekranie zgody Google.</p>
+
+<hr>
+<h2 lang="en">Summary (English)</h2>
+<p lang="en">Personal OS is a private, non-commercial organizer. With the user's explicit consent it accesses only the user's primary Google Calendar events, solely to display them in the app and sync changes both ways. Google tokens are stored only server-side in encrypted storage (Supabase Vault). Google user data is never sold, shared with third parties, used for advertising or used to train AI models. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Users can disconnect at any time in the app settings or at myaccount.google.com/permissions, and may request deletion of their account and data.</p>
+</body>
+</html>
